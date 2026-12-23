@@ -1,0 +1,8 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #f4f1ea; color: #111; font: 18px/1.6 system-ui, sans-serif; border-top: 12px solid #10593a; }
+main, footer { max-width: 40rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+a { color: #10593a; }
+.dugme { display: inline-block; padding: .6rem 1.2rem; background: #f5d90a; color: #111; font-weight: 700; text-decoration: none; }
+a:focus-visible { outline: 3px solid #111; outline-offset: 2px; }
